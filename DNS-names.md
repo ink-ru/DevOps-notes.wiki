@@ -61,3 +61,17 @@ https://github.com/WGH-/openvpn-update-resolv-conf/blob/master/update-systemd-ne
 
 
 systemctl status systemd-resolved
+
+```
+[Resolve]
+
+MulticastDNS=no
+LLMNR=no
+
+DNS=1.1.1.1  8.8.4.4
+FallbackDNS=8.8.8.8
+Domains=~.
+```
+
+systemctl restart systemd-resolved
+resolvectl status
