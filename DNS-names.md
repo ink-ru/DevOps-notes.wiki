@@ -4,6 +4,8 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 
 ## Resolveconf
 
+https://wiki.debian.org/resolv.conf
+
 sudo apt install resolvconf
 
 
