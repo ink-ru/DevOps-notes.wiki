@@ -7,7 +7,6 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 sudo apt install resolvconf
 
 
-
 ```bash
 sudo systemctl status resolvconf
 ```
@@ -20,12 +19,19 @@ https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
 ```bash
 sudo systemctl enable resolvconf
 ```
-
 Edit /etc/rsolve.conf
+
+```
+resolvconf --enable-updates
+resolvconf -u
+```
 
 To check:
 
 `resolvconf -l`
+
+/etc/resolvconf/resolv.conf.d/head
+
 
 ***
 
@@ -45,5 +51,13 @@ Edit _/etc/dnsmasq.conf_ add:
 >`dns=dnsmasq`
 
 ## systemd-resolved
+
+
+`sudo apt install openvpn-systemd-resolved`
+
+https://github.com/jonathanio/update-systemd-resolved 
+
+https://github.com/WGH-/openvpn-update-resolv-conf/blob/master/update-systemd-network.sh 
+
 
 systemctl status systemd-resolved
