@@ -8,4 +8,10 @@ rsolve.conf
 `sudo service dnsmasq restart`
 
 Edit _/etc/dnsmasq.conf_ add:
+
 `resolv-file=/etc/resolv.dnsmasq.conf`
+
+> [!NOTE]
+> Disable to use resolve.conf
+> In config &mdash; _/etc/NetworkManager/NetworkManager.conf_ comment line:
+>`dns=dnsmasq`
