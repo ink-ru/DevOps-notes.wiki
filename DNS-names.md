@@ -2,22 +2,34 @@
 https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 -->
 
-### Resolve
+## Resolveconf
 
 sudo apt install resolvconf
 
-rsolve.conf
+
 
 ```bash
 sudo systemctl status resolvconf
-#sudo systemctl enable resolvconf
 ```
+
 If not installed :no_entry_sign:
 <!--
 https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
 -->
 
-### dnsmasq
+```bash
+sudo systemctl enable resolvconf
+```
+
+Edit /etc/rsolve.conf
+
+To check:
+
+`resolvconf -l`
+
+***
+
+## dnsmasq
 
 `echo -e "\n8.8.8.8\n"  >> /etc/resolv.dnsmasq.conf`
 
@@ -32,6 +44,6 @@ Edit _/etc/dnsmasq.conf_ add:
 > In config &mdash; _/etc/NetworkManager/NetworkManager.conf_ comment line:
 >`dns=dnsmasq`
 
-### systemd-resolved
+## systemd-resolved
 
 systemctl status systemd-resolved
